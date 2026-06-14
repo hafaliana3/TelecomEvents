@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "com.telecom.events.app-debug-33:/drawable_rounded_info_bg.xml.flat",
+        "source": "com.telecom.events.app-main-35:/drawable/rounded_info_bg.xml"
+    },
+    {
+        "merged": "com.telecom.events.app-debug-33:/drawable_btn_register_outline.xml.flat",
+        "source": "com.telecom.events.app-main-35:/drawable/btn_register_outline.xml"
+    },
+    {
+        "merged": "com.telecom.events.app-debug-33:/drawable_circle_bg_light.xml.flat",
+        "source": "com.telecom.events.app-main-35:/drawable/circle_bg_light.xml"
+    },
+    {
+        "merged": "com.telecom.events.app-debug-33:/layout_activity_main.xml.flat",
+        "source": "com.telecom.events.app-main-35:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.telecom.events.app-debug-33:/layout_activity_detail.xml.flat",
+        "source": "com.telecom.events.app-main-35:/layout/activity_detail.xml"
+    },
+    {
+        "merged": "com.telecom.events.app-debug-33:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.telecom.events.app-main-35:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.telecom.events.app-debug-33:/layout_item_event.xml.flat",
+        "source": "com.telecom.events.app-main-35:/layout/item_event.xml"
+    },
+    {
+        "merged": "com.telecom.events.app-debug-33:/layout_item_sub_activity.xml.flat",
+        "source": "com.telecom.events.app-main-35:/layout/item_sub_activity.xml"
+    }
+]
